@@ -8,9 +8,6 @@ classification with feedforward neural networks on the MNIST and Fashion-MNIST d
 The completed notebook with all code, plots, and model results.
 Click the badge to open and run it in Google Colab:
 
-**all the same, whichever works**
-https://github.com/miless916/DS-201-cap4/blob/main/Capstone_4_DS201.ipynb
-https://colab.research.google.com/github/miless916/DS-201-cap4/blob/main/Capstone_4_DS201.ipynb
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/miless916/DS-201-cap4/blob/main/Capstone_4_DS201.ipynb)
 
 
